@@ -1,5 +1,11 @@
 ## Какой у меня браузер?
 https://browser-info.ru
+<br>
+https://whatbrowser.ru
+<br>
+https://www.whatsmybrowser.org
+<br>
+https://sitedozor.ru/what-is-my-browser
 
 ## [Chrome](https://whatbrowser.ru/#!N4IgRgTg9g7gzgUwgfTgSwF4JALlACwTQHN8AXXATgDZKAaEGNAEzP1wEZKAmABgF8GAYyhQA1mgRxcZCAFcEDAGYAbAIZx2OAHZyVKhgCs1ANzVLtuUAm1qwKhM1xK1KxAxNJ0USzr0rBEHVtYjk1YmwcEHkAWgAlAFUQBh8VNG1I2QUGOCEIBBsLKxARFSgUZgQABzZcbgAWBiq0AA8EFWQINTI0KE4GQhJyTl4ADl4GJlYtLj5AsOKFqIBZKAw0fTUAegBWADpeAAIACgB1dOZYOEOAOQAVQ45eA4BuQ/Ptanq3lq+ASkOAEEqlUHKcEGAANJoMi7ADMAHY9nDqCdIQAJO7LAAydEOaTECEOAHEEEIxFAAQBhfDQAC2CC2T24Bz2O14vH21DhhwAyuY1BA0PCkSjkuBoPAkMVbAzcCAafTsB4vL1fCBmaz2Zy9tzxXS1IZyvLmSBAjZiOlIqBZZEQAAhNLaMRmlLSPAgW3yj6XeDizwQbzqp6ukCVExoITWwJCKpyYqCoT4GFkshyfLytR05hfM38fhAA)
 ```
