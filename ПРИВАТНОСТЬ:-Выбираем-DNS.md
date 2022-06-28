@@ -12,6 +12,8 @@ https://browserleaks.com/dns
 https://dnsleak.com
 <br>
 https://whoer.net/ru/dns-leak-test
+<br>
+https://www.whatismybrowser.com
 
 ## Apps
 https://www.sordum.org/7952/dns-jumper-v2-2
