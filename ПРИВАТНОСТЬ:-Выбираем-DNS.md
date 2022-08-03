@@ -15,6 +15,8 @@ https://whoer.net/ru/dns-leak-test
 <br>
 https://www.whatismybrowser.com
 <br>
+https://webbrowsertools.com/ip-address
+<br>
 https://www.cloudflare.com/cdn-cgi/trace
 
 ## Apps
