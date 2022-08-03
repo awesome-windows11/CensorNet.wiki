@@ -14,6 +14,8 @@ https://dnsleak.com
 https://whoer.net/ru/dns-leak-test
 <br>
 https://www.whatismybrowser.com
+<br>
+https://www.cloudflare.com/cdn-cgi/trace
 
 ## Apps
 https://www.sordum.org/7952/dns-jumper-v2-2
